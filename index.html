@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest Library Shelf</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="sidebar" aria-label="Book categories">
+    <h2>Categories</h2>
+    <ul>
+      <li>Fiction</li>
+      <li>Non-Fiction</li>
+      <li>Self-Help</li>
+      <li>Tech</li>
+      <li>History</li>
+    </ul>
+  </nav>
+  <main>
+    <header class="banner">
+      <h1>Welcome to BookNest</h1>
+      <p>Current Reads: <span class="current-reads">The Great Gatsby, Ikigai, Self Coaching 101, Atlas of AI</span></p>
+    </header>
+    <section class="books-grid" aria-label="Bookshelf">
+      <article class="book-card">
+        <figure>
+          <img src="https://www.gutenberg.org/cache/epub/64317/pg64317.cover.medium.jpg" alt="Book cover for The Great Gatsby" />
+          <figcaption>
+            <h3>The Great Gatsby</h3>
+            <p class="author">by F. Scott Fitzgerald</p>
+            <div class="stars" title="4.5 stars">★★★★☆</div>
+            <span class="genre">Genre : Fiction</span>
+          </figcaption>
+        </figure>
+      </article>
+      <article class="book-card">
+        <figure>
+          <img src="https://ikkadukka.com/cdn/shop/products/ikigai-the-japanese-secret-to-a-long-and-happy-life-book-books-house-home-lifestyle-newarrivals-product-type-ikkadukka-store-ikka-dukka-eclectic-online_580.jpg?v=1584737493" alt="Book cover for Ikigai" />
+          <figcaption>
+            <h3>Ikigai</h3>
+            <p class="author">by Yuval Noah Harari</p>
+            <div class="stars" title="3 stars">★★★☆☆</div>
+            <span class="genre">Genre : History</span>
+          </figcaption>
+        </figure>
+      </article>
+      <article class="book-card">
+        <figure>
+          <img src="https://m.media-amazon.com/images/I/612Hw7LaCLL._UF1000,1000_QL80_.jpg" alt="Book cover for Self Coaching 101" />
+          <figcaption>
+            <h3>Self Coaching 101</h3>
+            <p class="author">by Brooke Castillo</p>
+            <div class="stars" title="3 stars">★★★☆☆</div>
+            <span class="genre">Genre : Self-help</span>
+          </figcaption>
+        </figure>
+      </article>
+      <article class="book-card">
+        <figure>
+          <img src="https://m.media-amazon.com/images/I/51n85acA26L.jpg" alt="Book cover for Atlas of AI" />
+          <figcaption>
+            <h3>Atlas of AI</h3>
+            <p class="author">by Kate Crawford</p>
+            <div class="stars" title="4 stars">★★★★☆</div>
+            <span class="genre">Genre : Tech</span>
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+    <aside class="recommended-reads" aria-label="Recommended Books">
+      <h2>Recommended Reads</h2>
+      <div class="recommend-list">
+        <div class="recommend-card">Atomic Habits</div>
+        <div class="recommend-card">Clean Code</div>
+        <div class="recommend-card">1984</div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
